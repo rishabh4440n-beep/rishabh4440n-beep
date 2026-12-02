@@ -1,4 +1,4 @@
-# Hi, I am [Rishabh kumar jha]!
+# Hi, I am Rishabh kumar jha
 ## About Me
 - B.Tech CSE Student at K.R. Mangalam University, Gurugram (Batch 2024-28)
 - Currently learning: Linux shell scripting, Git/GitHub workflows, and Python
