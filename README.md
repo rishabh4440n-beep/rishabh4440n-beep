@@ -12,7 +12,7 @@
 | Concepts | File Systems, Process Management, REST APIs, Markdown |
 
 ## Featured Projects
-- [CSE103 Lab — LAB 3](https://github.com/[rishabh4440n-beep]/cse103-lab-LAB3)
+- [DeveloperPortfolio](https://github.com/[rishabh4440n-beep]/cse103-lab-LAB3)
 Git workflows, API interaction, and Markdown documentation
 
 ## Currently Working On
