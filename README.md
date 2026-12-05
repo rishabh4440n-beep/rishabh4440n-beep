@@ -12,7 +12,7 @@
 | Concepts | File Systems, Process Management, REST APIs, Markdown |
 
 ## Featured Projects
-- [DeveloperPortfolio]([https://github.com/rishabh4440n-beep/DeveloperPortfolio]
+- DeveloperPortfolio[https://github.com/rishabh4440n-beep/DeveloperPortfolio]
 Git workflows, API interaction, and Markdown documentation
 
 ## Currently Working On
